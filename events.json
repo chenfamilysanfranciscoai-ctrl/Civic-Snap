@@ -11,8 +11,8 @@
     "events": [
       {
         "name": "Esplanade Beach Cleanup, Pacifica",
-        "date": "2026-11-26",
-        "day": "Thursday",
+        "date": "2026-12-02",
+        "day": "Wednesday",
         "start": "9:00 AM",
         "end": "11:00 AM",
         "lat": 37.598,
@@ -29,20 +29,39 @@
         ]
       },
       {
-        "name": "Mussel Rock Beach Cleanup",
-        "date": "2026-11-28",
+        "name": "Rockaway Beach Cleanup, Pacifica",
+        "date": "2026-12-05",
         "day": "Saturday",
         "start": "9:00 AM",
         "end": "11:00 AM",
-        "lat": 37.6659,
-        "lng": -122.4904,
-        "location": "Mussel Rock carpark, Westline Drive, Daly City, CA",
-        "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLScq691daox7vG8NDgnTlsshUP_lf2qCxgCxRQI-V6HNVa5v0w/viewform",
+        "lat": 37.6098,
+        "lng": -122.4975,
+        "location": "Rockaway Beach, North Beach parking lot near Best Western, Pacifica",
+        "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeso-L2yeHgq8AGXlsJSeHzQAaHXipDjUsxN4z9-fh2twMEIA/viewform",
         "tags": [
           "cleanup",
           "moderate",
           "outdoors",
           "beach",
+          "beginner-friendly",
+          "family-friendly"
+        ]
+      },
+      {
+        "name": "San Pedro Creek Cleanup, Pacifica",
+        "date": "2026-12-05",
+        "day": "Saturday",
+        "start": "9:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.5891,
+        "lng": -122.5004,
+        "location": "San Pedro Terrace Road trail head, 751 San Pedro Terrace Road, Pacifica",
+        "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc0yHCe_fO2z-3gVwz5BFc0cpmIn-ga9Df5dzNS9zu_V1zRCQ/viewform",
+        "tags": [
+          "cleanup",
+          "moderate",
+          "outdoors",
+          "creek",
           "beginner-friendly",
           "family-friendly"
         ]
@@ -74,7 +93,7 @@
         "end": "11:00 AM",
         "lat": 37.629,
         "lng": -122.4947,
-        "location": "Sharp Park Beach, Pacifica - corner of Beach Boulevard and Clarendon",
+        "location": "Corner of Beach Boulevard and Clarendon, Sharp Park Beach, Pacifica, CA",
         "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfVdK6L3JcCl4fK6JQl05L5QQGi-fEF84LYToB3M5pZpeN-6Q/viewform",
         "tags": [
           "cleanup",
@@ -86,21 +105,22 @@
         ]
       },
       {
-        "name": "Foster City Cleanup - Foster Square",
+        "name": "Foster City Cleanup - 3rd Sunday (December: Foster Square)",
         "date": "2026-12-20",
         "day": "Sunday",
         "start": "9:00 AM",
         "end": "11:00 AM",
         "lat": 37.5592,
         "lng": -122.2672,
-        "location": "780 Alma Lane, Foster City, CA 94404",
+        "location": "Foster Square, 780 Alma Lane, Foster City, CA 94404",
         "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLScNW3unZRKSfxQemDndPFxZxk3qxGMQec85rbb3tcZU5-2seQ/viewform",
         "tags": [
           "cleanup",
           "moderate",
           "outdoors",
           "beginner-friendly",
-          "family-friendly"
+          "family-friendly",
+          "social"
         ]
       },
       {
@@ -123,15 +143,54 @@
         ]
       },
       {
-        "name": "Mussel Rock Beach Cleanup",
+        "name": "Mussel Rock Beach Cleanup & Habitat Restoration",
         "date": "2026-12-26",
         "day": "Saturday",
         "start": "9:00 AM",
         "end": "11:00 AM",
         "lat": 37.6659,
         "lng": -122.4904,
-        "location": "Mussel Rock carpark, Westline Drive, Daly City, CA",
+        "location": "Mussel Rock carpark, Westline Drive, Daly City",
         "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLScq691daox7vG8NDgnTlsshUP_lf2qCxgCxRQI-V6HNVa5v0w/viewform",
+        "tags": [
+          "cleanup",
+          "restoration",
+          "active",
+          "outdoors",
+          "beach",
+          "beginner-friendly",
+          "family-friendly"
+        ]
+      },
+      {
+        "name": "Surfer's & Harbor Beach Cleanup, HMB",
+        "date": "2026-12-26",
+        "day": "Saturday",
+        "start": "9:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.5012,
+        "lng": -122.4748,
+        "location": "Near boat launch ramp, Pillar Point, Half Moon Bay",
+        "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLScJfPg4DXpk1aSQ66uzEK0JP3EJh4C9OUp_82Me-J1X5nU8ew/viewform",
+        "tags": [
+          "cleanup",
+          "moderate",
+          "outdoors",
+          "beach",
+          "beginner-friendly",
+          "family-friendly"
+        ]
+      },
+      {
+        "name": "Surfer's & Harbor Beach Cleanup, HMB",
+        "date": "2026-12-26",
+        "day": "Saturday",
+        "start": "9:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.4636,
+        "lng": -122.4286,
+        "location": "Near the boat launch ramp, Pillar Point Launch Ramp, Half Moon Bay, CA",
+        "bookingUrl": "https://docs.google.com/forms/d/e/1FAIpQLScJfPg4DXpk1aSQ66uzEK0JP3EJh4C9OUp_82Me-J1X5nU8ew/viewform",
         "tags": [
           "cleanup",
           "moderate",
@@ -198,7 +257,7 @@
         "name": "Volunteer Outdoors at Redwood Grove in Los Altos",
         "date": "2026-12-05",
         "day": "Saturday",
-        "start": "",
+        "start": "9:00 AM",
         "end": null,
         "lat": 37.3742,
         "lng": -122.1185,
@@ -233,6 +292,43 @@
         ]
       },
       {
+        "name": "Planting at Byrne Preserve in Los Altos Hills",
+        "date": "2026-12-06",
+        "day": "Sunday",
+        "start": "9:00 AM",
+        "end": null,
+        "lat": 37.3649,
+        "lng": -122.16,
+        "location": "Byrne Preserve, 27210 Altamont Road, Los Altos Hills, CA 94022",
+        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/06/volunteer-at-byrne-preserve",
+        "tags": [
+          "planting",
+          "moderate",
+          "outdoors",
+          "woodland",
+          "beginner-friendly",
+          "family-friendly"
+        ]
+      },
+      {
+        "name": "Volunteer Outdoors in Los Gatos at Cherry Springs Pond",
+        "date": "2026-12-06",
+        "day": "Sunday",
+        "start": "9:00 AM",
+        "end": null,
+        "lat": 37.2266,
+        "lng": -121.9747,
+        "location": "Cherry Springs, Sierra Azul Open Space Preserve, 18199 Pheasant Road, Los Gatos, CA 95032",
+        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/06/volunteer-cherry-springs-sierra-azul",
+        "tags": [
+          "restoration",
+          "active",
+          "outdoors",
+          "woodland",
+          "beginner-friendly"
+        ]
+      },
+      {
         "name": "Burn Pile Build at Pearson-Arastradero Preserve",
         "date": "2026-12-09",
         "day": "Wednesday",
@@ -247,6 +343,25 @@
           "active",
           "outdoors",
           "woodland"
+        ]
+      },
+      {
+        "name": "Volunteer Outdoors in Palo Alto: Bioretention Area Maintenance at Southgate",
+        "date": "2026-12-12",
+        "day": "Saturday",
+        "start": "9:00 AM",
+        "end": null,
+        "lat": 37.4443,
+        "lng": -122.1598,
+        "location": "Miramonte Ave. and Castilleja Ave., Palo Alto, CA 94306",
+        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/12/volunteer-at-southgate",
+        "tags": [
+          "restoration",
+          "invasive-removal",
+          "active",
+          "outdoors",
+          "wetland",
+          "beginner-friendly"
         ]
       },
       {
@@ -291,12 +406,12 @@
         "name": "Volunteer Outside at McClellan Ranch Preserve in Cupertino",
         "date": "2026-12-13",
         "day": "Sunday",
-        "start": "9:00 AM",
+        "start": "1:00 PM",
         "end": null,
         "lat": 37.3132,
         "lng": -122.0628,
         "location": "McClellan Ranch Preserve, 22221 McClellan Road, Cupertino, CA 95014",
-        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/13/volunteer-at-mcclellan-ranch-preserve-in-cupertino",
+        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/13/volunteer-at-mcclellan-ranch-preserve-in-cupertino-pm",
         "tags": [
           "restoration",
           "invasive-removal",
@@ -308,18 +423,39 @@
         ]
       },
       {
-        "name": "Seniors 65+: Volunteer Outdoors in Cupertino at McClellan Ranch Preserve",
+        "name": "Volunteer Outside at McClellan Ranch Preserve in Cupertino",
+        "date": "2026-12-13",
+        "day": "Sunday",
+        "start": "9:00 AM",
+        "end": null,
+        "lat": 37.3132,
+        "lng": -122.0628,
+        "location": "22221 McClellan Road, Cupertino, CA 95014",
+        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/13/volunteer-at-mcclellan-ranch-preserve-in-cupertino",
+        "tags": [
+          "restoration",
+          "invasive-removal",
+          "active",
+          "outdoors",
+          "woodland",
+          "beginner-friendly",
+          "family-friendly"
+        ]
+      },
+      {
+        "name": "Seniors 65+: Volunteer Outdoors at McClellan Ranch Preserve",
         "date": "2026-12-16",
         "day": "Wednesday",
         "start": "9:00 AM",
         "end": null,
         "lat": 37.3132,
         "lng": -122.0628,
-        "location": "McClellan Ranch Preserve, 22221 McClellan Road, Cupertino, CA 95014",
+        "location": "22221 McClellan Road, Cupertino, CA 95014",
         "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/16/seniors-volunteer-at-mcclellan-ranch-preserve-in-cupertino",
         "tags": [
-          "nature-walk",
-          "relaxed",
+          "restoration",
+          "invasive-removal",
+          "moderate",
           "outdoors",
           "woodland",
           "beginner-friendly",
@@ -370,8 +506,8 @@
         "day": "Saturday",
         "start": "9:00 AM",
         "end": null,
-        "lat": 37.4253,
-        "lng": -122.0927,
+        "lat": 37.4303,
+        "lng": -122.0869,
         "location": "2940 North Shoreline Boulevard, Mountain View, CA 94043",
         "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/19/volunteer-outdoors-in-mountain-view-shoreline",
         "tags": [
@@ -382,26 +518,7 @@
         ]
       },
       {
-        "name": "Afternoon Planting Party at Foothills Nature Preserve",
-        "date": "2026-12-20",
-        "day": "Sunday",
-        "start": "1:00 PM",
-        "end": null,
-        "lat": 37.3662,
-        "lng": -122.1743,
-        "location": "Foothills Nature Preserve, 3300 Page Mill Road, Palo Alto, CA 94304",
-        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/20/volunteer-outdoors-foothills-nature-preserve-pm",
-        "tags": [
-          "planting",
-          "moderate",
-          "outdoors",
-          "woodland",
-          "beginner-friendly",
-          "family-friendly"
-        ]
-      },
-      {
-        "name": "Volunteer in Redwood City: Solstice Planting at Stulsaft Park",
+        "name": "Solstice Planting at Stulsaft Park",
         "date": "2026-12-20",
         "day": "Sunday",
         "start": "9:00 AM",
@@ -416,26 +533,8 @@
           "outdoors",
           "woodland",
           "beginner-friendly",
-          "family-friendly"
-        ]
-      },
-      {
-        "name": "Morning Planting Party at Foothills Nature Preserve",
-        "date": "2026-12-20",
-        "day": "Sunday",
-        "start": "9:00 AM",
-        "end": null,
-        "lat": 37.3662,
-        "lng": -122.1743,
-        "location": "Foothills Nature Preserve, 3300 Page Mill Road, Palo Alto, CA 94304",
-        "bookingUrl": "https://www.grassrootsecology.org/event-calendar/2026/12/20/volunteer-outdoors-foothills-nature-preserve-am",
-        "tags": [
-          "planting",
-          "moderate",
-          "outdoors",
-          "woodland",
-          "beginner-friendly",
-          "family-friendly"
+          "family-friendly",
+          "social"
         ]
       }
     ],
@@ -454,8 +553,25 @@
     "events": [
       {
         "name": "Volunteer Information Session (online)",
-        "date": "2026-11-26",
-        "day": "Thursday",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": null,
+        "lat": 38.1549,
+        "lng": -79.0697,
+        "location": "Online",
+        "bookingUrl": "https://www.mentortutorconnection.org/mc-events/volunteer-information-session-online-2/",
+        "tags": [
+          "relaxed",
+          "indoors",
+          "beginner-friendly",
+          "educational"
+        ]
+      },
+      {
+        "name": "Volunteer Information Session (online)",
+        "date": "2026-12-02",
+        "day": "Wednesday",
         "start": "12:00 PM",
         "end": null,
         "lat": 38.1549,
@@ -477,24 +593,6 @@
     "org": "Civic Joy Fund Bayview Cleanup",
     "color": "#7a5a2a",
     "events": [
-      {
-        "name": "Bayview 3rd Street Community Cleanup",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "10:00 AM",
-        "end": "11:00 AM",
-        "lat": 37.7387,
-        "lng": -122.3897,
-        "location": "1605 Jerrold Ave, San Francisco, CA 94124",
-        "bookingUrl": "https://www.mobilize.us/civicjoyfund/",
-        "tags": [
-          "moderate",
-          "outdoors",
-          "beginner-friendly",
-          "family-friendly",
-          "social"
-        ]
-      },
       {
         "name": "Bayview 3rd Street Community Cleanup",
         "date": "2026-12-05",
@@ -620,6 +718,24 @@
           "family-friendly",
           "social"
         ]
+      },
+      {
+        "name": "Bayview 3rd Street Community Cleanup",
+        "date": "2027-01-23",
+        "day": "Saturday",
+        "start": "10:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.7387,
+        "lng": -122.3897,
+        "location": "1605 Jerrold Ave, San Francisco, CA 94124",
+        "bookingUrl": "https://www.mobilize.us/civicjoyfund/",
+        "tags": [
+          "moderate",
+          "outdoors",
+          "beginner-friendly",
+          "family-friendly",
+          "social"
+        ]
       }
     ],
     "cause": "civic",
@@ -672,404 +788,6 @@
     "color": "#b5651d",
     "events": [
       {
-        "name": "Excelsior Community Pantry",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "10:00 AM",
-        "end": "12:30 PM",
-        "lat": 37.7278,
-        "lng": -122.4307,
-        "location": "302 Silver Ave, San Francisco, CA 94112",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=907063",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 11/28/2026",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "11:00 AM",
-        "end": "2:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1272182",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 11/28/2026",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "11:30 AM",
-        "end": "2:30 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1272182",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 11/28/2026",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "12:00 PM",
-        "end": "3:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1272182",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Grace Fellowship Community Church",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "12:00 PM",
-        "end": "2:30 PM",
-        "lat": 37.7645,
-        "lng": -122.4255,
-        "location": "3265 16th St, San Francisco, CA 94103",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1166196",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Marin Warehouse - Afternoon",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1268943",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 11/28/2026",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "12:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1272182",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Florence Fang Community Farm",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "7:30 AM",
-        "end": "10:30 AM",
-        "lat": 37.7307,
-        "lng": -122.3963,
-        "location": "2 Diana Street, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=969880",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Illinois Warehouse - First Shift",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "8:00 AM",
-        "end": "10:30 AM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1268916",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Heritage Homes Pantry",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "12:00 PM",
-        "end": "2:30 PM",
-        "lat": 37.7101,
-        "lng": -122.4125,
-        "location": "243 Rey St, San Francisco, CA 94134",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=566833",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "City Team Food Pantry",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "8:30 AM",
-        "end": "11:00 AM",
-        "lat": 37.78,
-        "lng": -122.4078,
-        "location": "164 6th St, San Francisco, CA 94103",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=613143",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Francis of Assisi",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "8:30 AM",
-        "end": "10:30 AM",
-        "lat": 37.7688,
-        "lng": -122.4246,
-        "location": "145 Guerrero St., San Francisco, CA 94103",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=822789",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "West Marin Community Resource Center",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "9:30 AM",
-        "end": "12:00 PM",
-        "lat": 38.0691,
-        "lng": -122.8069,
-        "location": "11431 State Route One, Point Reyes Station, CA 94956",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204859",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Curbside SF",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "10:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St., San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 12/01/2026",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "10:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338094",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 12/01/2026",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "11:00 AM",
-        "end": "2:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338094",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Illinois Warehouse - Second Shift - 2026-27 Winter",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "11:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306917",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Curbside SF",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St., San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Marin Warehouse - Afternoon - 2026-27 Winter",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306918",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Natalie Gubb Commons Pantry",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "2:00 PM",
-        "end": "4:00 PM",
-        "lat": 37.7884,
-        "lng": -122.3939,
-        "location": "255 Fremont St, San Francisco, CA 94105",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1290163",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "8:00 AM",
-        "end": "10:00 AM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306912",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Salvation Army of Marin",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "8:00 AM",
-        "end": "10:00 AM",
-        "lat": 37.9721,
-        "lng": -122.5166,
-        "location": "351 Mission Ave, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=552192",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Salvation Army All Nations Corps",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "8:30 AM",
-        "end": "11:00 AM",
-        "lat": 37.7158,
-        "lng": -122.471,
-        "location": "4000 19th Ave, San Francisco, CA 94132",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1120093",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "OMI Family Resource Center",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "8:45 AM",
-        "end": "11:30 AM",
-        "lat": 37.7225,
-        "lng": -122.4569,
-        "location": "218 Granada Ave, San Francisco, CA 94112",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1230077",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "DRIVERS - San Francisco Deliveries - 12/01/2026",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338094",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Marin Warehouse - Morning - 2026-27 Winter",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:00 AM",
-        "end": "11:00 AM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306914",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "West Marin Community Resource Center",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 38.0691,
-        "lng": -122.8069,
-        "location": "11431 State Route One, Point Reyes Station, CA 94956",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204860",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Potrero Hill Family Resource Center",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:15 AM",
-        "end": "12:00 PM",
-        "lat": 37.7533,
-        "lng": -122.3952,
-        "location": "129 Dakota St, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=972428",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Curbside SF",
         "date": "2026-12-02",
         "day": "Wednesday",
@@ -1098,6 +816,20 @@
         ]
       },
       {
+        "name": "Western Addition Community Market - 2026-27 Winter",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "10:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307019",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/02/2026",
         "date": "2026-12-02",
         "day": "Wednesday",
@@ -1109,21 +841,6 @@
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338130",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Illinois Warehouse - Second Shift - 2026-27 Winter",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "11:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306929",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -1179,6 +896,34 @@
         "lng": -122.4997,
         "location": "Marin Community Clinic Health Hub, 3110 Kerner Blvd, San Rafael, CA 94901",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=536314",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "12:45 PM",
+        "end": "3:15 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307000",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Western Addition Community Market - 2026-27 Winter",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "12:45 PM",
+        "end": "3:15 PM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307019",
         "tags": [
           "moderate"
         ]
@@ -1254,6 +999,21 @@
         ]
       },
       {
+        "name": "San Francisco Warehouse - Late Afternoon - 2026-27 Winter",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "3:00 PM",
+        "end": "5:00 PM",
+        "lat": 37.7544,
+        "lng": -122.3935,
+        "location": "900 Pennsylvania Ave, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306941",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
         "name": "Meals on Wheels HDG",
         "date": "2026-12-02",
         "day": "Wednesday",
@@ -1296,21 +1056,6 @@
         ]
       },
       {
-        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "8:00 AM",
-        "end": "10:00 AM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306923",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "North Beach Citizens",
         "date": "2026-12-02",
         "day": "Wednesday",
@@ -1320,6 +1065,20 @@
         "lng": -122.4053,
         "location": "1034 Kearny St, San Francisco, CA 94133",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=746181",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Western Addition Community Market - 2026-27 Winter",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "8:00 AM",
+        "end": "10:45 AM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307019",
         "tags": [
           "moderate"
         ]
@@ -1353,18 +1112,17 @@
         ]
       },
       {
-        "name": "Marin Warehouse - Morning - 2026-27 Winter",
+        "name": "Chinatown - SFP",
         "date": "2026-12-02",
         "day": "Wednesday",
-        "start": "9:00 AM",
-        "end": "11:00 AM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306922",
+        "start": "9:30 AM",
+        "end": "11:30 AM",
+        "lat": 37.7966,
+        "lng": -122.4096,
+        "location": "838 Pacific Ave, San Francisco, CA 94133",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=967591",
         "tags": [
-          "moderate",
-          "indoors"
+          "moderate"
         ]
       },
       {
@@ -1537,21 +1295,6 @@
         ]
       },
       {
-        "name": "Marin Warehouse - THU Afternoon - 2026-27 Winter",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306934",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "San Geronimo - THU",
         "date": "2026-12-03",
         "day": "Thursday",
@@ -1688,20 +1431,6 @@
         "lng": -122.6672,
         "location": "5800 Sir Francis Drake Blvd, San Geronimo, CA 94963",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=536327",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "China Basin Community Market - 2026-27 Winter",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "start": "10:00 AM",
-        "end": "12:15 PM",
-        "lat": 37.7714,
-        "lng": -122.3917,
-        "location": "1340 4th St, San Francisco, CA 94158",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307022",
         "tags": [
           "moderate"
         ]
@@ -1917,21 +1646,6 @@
         ]
       },
       {
-        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "start": "8:00 AM",
-        "end": "10:30 AM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306942",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "OMI Senior Food Pantry at SFSU",
         "date": "2026-12-04",
         "day": "Friday",
@@ -2086,20 +1800,6 @@
         ]
       },
       {
-        "name": "Grace Fellowship Community Church",
-        "date": "2026-12-05",
-        "day": "Saturday",
-        "start": "12:00 PM",
-        "end": "2:30 PM",
-        "lat": 37.7645,
-        "lng": -122.4255,
-        "location": "3265 16th St, San Francisco, CA 94103",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1166196",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "DRIVERS - San Francisco Deliveries - 12/05/2026",
         "date": "2026-12-05",
         "day": "Saturday",
@@ -2226,20 +1926,6 @@
         ]
       },
       {
-        "name": "China Basin Community Market - 2026-27 Winter",
-        "date": "2026-12-07",
-        "day": "Monday",
-        "start": "8:00 AM",
-        "end": "10:45 AM",
-        "lat": 37.7714,
-        "lng": -122.3917,
-        "location": "1340 4th St, San Francisco, CA 94158",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306979",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "City Team Food Pantry",
         "date": "2026-12-07",
         "day": "Monday",
@@ -2249,20 +1935,6 @@
         "lng": -122.4078,
         "location": "164 6th St, San Francisco, CA 94103",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=613143",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Francis of Assisi",
-        "date": "2026-12-07",
-        "day": "Monday",
-        "start": "8:30 AM",
-        "end": "10:30 AM",
-        "lat": 37.7688,
-        "lng": -122.4246,
-        "location": "145 Guerrero St., San Francisco, CA 94103",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=822789",
         "tags": [
           "moderate"
         ]
@@ -2338,6 +2010,20 @@
         ]
       },
       {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-08",
+        "day": "Tuesday",
+        "start": "11:30 AM",
+        "end": "2:15 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "Curbside SF",
         "date": "2026-12-08",
         "day": "Tuesday",
@@ -2349,21 +2035,6 @@
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "San Francisco Warehouse - Afternoon - 2026-27 Winter",
-        "date": "2026-12-08",
-        "day": "Tuesday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.7544,
-        "lng": -122.3935,
-        "location": "900 Pennsylvania Ave, San Francisco, CA 94107",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306930",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -2398,29 +2069,14 @@
         "name": "Western Addition Community Market - 2026-27 Winter",
         "date": "2026-12-08",
         "day": "Tuesday",
-        "start": "4:15 PM",
-        "end": "6:45 PM",
+        "start": "2:00 PM",
+        "end": "4:30 PM",
         "lat": 37.7807,
         "lng": -122.4294,
         "location": "1239 Turk St, San Francisco, CA 94115",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307006",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
-        "date": "2026-12-08",
-        "day": "Tuesday",
-        "start": "8:00 AM",
-        "end": "10:00 AM",
-        "lat": 37.7491,
-        "lng": -122.3869,
-        "location": "1050 Marin St, San Francisco, CA 94124",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306912",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -2620,6 +2276,21 @@
         ]
       },
       {
+        "name": "San Francisco Warehouse - Afternoon - 2026-27 Winter",
+        "date": "2026-12-09",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.7544,
+        "lng": -122.3935,
+        "location": "900 Pennsylvania Ave, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306977",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/09/2026",
         "date": "2026-12-09",
         "day": "Wednesday",
@@ -2756,20 +2427,6 @@
         "lng": -122.4053,
         "location": "1034 Kearny St, San Francisco, CA 94133",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=746181",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Western Addition Community Market - 2026-27 Winter",
-        "date": "2026-12-09",
-        "day": "Wednesday",
-        "start": "8:00 AM",
-        "end": "10:45 AM",
-        "lat": 37.7807,
-        "lng": -122.4294,
-        "location": "1239 Turk St, San Francisco, CA 94115",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307019",
         "tags": [
           "moderate"
         ]
@@ -2943,6 +2600,35 @@
         ]
       },
       {
+        "name": "MCC Health Hub - Novato - THU - Temporary Location 11/19 - 2/25",
+        "date": "2026-12-10",
+        "day": "Thursday",
+        "start": "12:00 PM",
+        "end": "3:30 PM",
+        "lat": 37.9573,
+        "lng": -122.4997,
+        "location": "Marin Community Clinic, 3110 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1344218",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "San Francisco Warehouse - THU Afternoon - 2026-27 Winter",
+        "date": "2026-12-10",
+        "day": "Thursday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.7544,
+        "lng": -122.3935,
+        "location": "900 Pennsylvania Ave, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306947",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
         "name": "San Geronimo - THU",
         "date": "2026-12-10",
         "day": "Thursday",
@@ -3041,17 +2727,18 @@
         ]
       },
       {
-        "name": "Western Addition Community Market - THU - 2026-27 Winter",
+        "name": "Illinois Warehouse - THU First Shift - 2026-27 Winter",
         "date": "2026-12-10",
         "day": "Thursday",
         "start": "8:00 AM",
-        "end": "10:45 AM",
-        "lat": 37.7807,
-        "lng": -122.4294,
-        "location": "1239 Turk St, San Francisco, CA 94115",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307025",
+        "end": "10:00 AM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306933",
         "tags": [
-          "moderate"
+          "moderate",
+          "indoors"
         ]
       },
       {
@@ -3134,20 +2821,6 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338290",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Sunset Neighborhood Beacon Center",
-        "date": "2026-12-11",
-        "day": "Friday",
-        "start": "10:30 AM",
-        "end": "1:00 PM",
-        "lat": 37.7535,
-        "lng": -122.496,
-        "location": "3010 Noriega St, San Francisco, CA 94122",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=845696",
         "tags": [
           "moderate"
         ]
@@ -3265,21 +2938,6 @@
         ]
       },
       {
-        "name": "Marin Warehouse - Afternoon - 2026-27 Winter",
-        "date": "2026-12-11",
-        "day": "Friday",
-        "start": "12:00 PM",
-        "end": "2:00 PM",
-        "lat": 37.9495,
-        "lng": -122.4909,
-        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306943",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "DRIVERS - San Francisco Deliveries - 12/11/2026",
         "date": "2026-12-11",
         "day": "Friday",
@@ -3350,6 +3008,21 @@
         ]
       },
       {
+        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
+        "date": "2026-12-11",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "end": "10:30 AM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306942",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
         "name": "OMI Senior Food Pantry at SFSU",
         "date": "2026-12-11",
         "day": "Friday",
@@ -3359,20 +3032,6 @@
         "lng": -122.4075,
         "location": "HSS Building, 1600 Holloway Ave, Room 206, San Francisco, CA 94132",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338905",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Western Addition Community Market - 2026-27 Winter",
-        "date": "2026-12-11",
-        "day": "Friday",
-        "start": "8:00 AM",
-        "end": "10:15 AM",
-        "lat": 37.7807,
-        "lng": -122.4294,
-        "location": "1239 Turk St, San Francisco, CA 94115",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307035",
         "tags": [
           "moderate"
         ]
@@ -3448,6 +3107,20 @@
         ]
       },
       {
+        "name": "Excelsior Community Pantry",
+        "date": "2026-12-12",
+        "day": "Saturday",
+        "start": "10:00 AM",
+        "end": "12:30 PM",
+        "lat": 37.7278,
+        "lng": -122.4307,
+        "location": "302 Silver Ave, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=907063",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/12/2026",
         "date": "2026-12-12",
         "day": "Saturday",
@@ -3499,6 +3172,20 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338312",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Grace Fellowship Community Church",
+        "date": "2026-12-12",
+        "day": "Saturday",
+        "start": "12:00 PM",
+        "end": "2:30 PM",
+        "lat": 37.7645,
+        "lng": -122.4255,
+        "location": "3265 16th St, San Francisco, CA 94103",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1166196",
         "tags": [
           "moderate"
         ]
@@ -3560,6 +3247,20 @@
         ]
       },
       {
+        "name": "Florence Fang Community Farm",
+        "date": "2026-12-12",
+        "day": "Saturday",
+        "start": "7:30 AM",
+        "end": "10:30 AM",
+        "lat": 37.7307,
+        "lng": -122.3963,
+        "location": "2 Diana Street, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=969880",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/12/2026",
         "date": "2026-12-12",
         "day": "Saturday",
@@ -3588,29 +3289,85 @@
         ]
       },
       {
-        "name": "China Basin Community Market - 2026-27 Winter",
-        "date": "2026-12-14",
-        "day": "Monday",
-        "start": "12:45 PM",
-        "end": "3:15 PM",
-        "lat": 37.7714,
-        "lng": -122.3917,
-        "location": "1340 4th St, San Francisco, CA 94158",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306979",
+        "name": "First United Presbyterian Church",
+        "date": "2026-12-12",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "11:30 AM",
+        "lat": 37.7344,
+        "lng": -122.4919,
+        "location": "1740 Sloat Blvd, San Francisco, CA 94132",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=845706",
         "tags": [
           "moderate"
         ]
       },
       {
-        "name": "China Basin Community Market - 2026-27 Winter",
+        "name": "Heritage Homes Pantry",
         "date": "2026-12-14",
         "day": "Monday",
-        "start": "8:00 AM",
-        "end": "10:45 AM",
-        "lat": 37.7714,
-        "lng": -122.3917,
-        "location": "1340 4th St, San Francisco, CA 94158",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306979",
+        "start": "12:00 PM",
+        "end": "2:30 PM",
+        "lat": 37.7101,
+        "lng": -122.4125,
+        "location": "243 Rey St, San Francisco, CA 94134",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=566833",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "City Team Food Pantry",
+        "date": "2026-12-14",
+        "day": "Monday",
+        "start": "8:30 AM",
+        "end": "11:00 AM",
+        "lat": 37.78,
+        "lng": -122.4078,
+        "location": "164 6th St, San Francisco, CA 94103",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=613143",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Francis of Assisi",
+        "date": "2026-12-14",
+        "day": "Monday",
+        "start": "8:30 AM",
+        "end": "10:30 AM",
+        "lat": 37.7688,
+        "lng": -122.4246,
+        "location": "145 Guerrero St., San Francisco, CA 94103",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=822789",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "West Marin Community Resource Center",
+        "date": "2026-12-14",
+        "day": "Monday",
+        "start": "9:30 AM",
+        "end": "12:00 PM",
+        "lat": 38.0691,
+        "lng": -122.8069,
+        "location": "11431 State Route One, Point Reyes Station, CA 94956",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204859",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Church Street Pantry",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "10:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7686,
+        "lng": -122.4294,
+        "location": "152 Church St, San Francisco, CA 94117",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=611546",
         "tags": [
           "moderate"
         ]
@@ -3658,15 +3415,15 @@
         ]
       },
       {
-        "name": "Western Addition Community Market - 2026-27 Winter",
+        "name": "China Basin Community Market - 2026-27 Winter",
         "date": "2026-12-15",
         "day": "Tuesday",
         "start": "11:30 AM",
         "end": "2:15 PM",
-        "lat": 37.7807,
-        "lng": -122.4294,
-        "location": "1239 Turk St, San Francisco, CA 94115",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307006",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
         "tags": [
           "moderate"
         ]
@@ -3686,15 +3443,85 @@
         ]
       },
       {
-        "name": "Western Addition Community Market - 2026-27 Winter",
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "2:00 PM",
+        "end": "4:30 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Natalie Gubb Commons Pantry",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "2:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7884,
+        "lng": -122.3939,
+        "location": "255 Fremont St, San Francisco, CA 94105",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1290163",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
         "date": "2026-12-15",
         "day": "Tuesday",
         "start": "4:15 PM",
         "end": "6:45 PM",
-        "lat": 37.7807,
-        "lng": -122.4294,
-        "location": "1239 Turk St, San Francisco, CA 94115",
-        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307006",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army of Marin",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "8:00 AM",
+        "end": "10:00 AM",
+        "lat": 37.9721,
+        "lng": -122.5166,
+        "location": "351 Mission Ave, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=552192",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army All Nations Corps",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "8:30 AM",
+        "end": "11:00 AM",
+        "lat": 37.7158,
+        "lng": -122.471,
+        "location": "4000 19th Ave, San Francisco, CA 94132",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1120093",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "OMI Family Resource Center",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "8:45 AM",
+        "end": "11:30 AM",
+        "lat": 37.7225,
+        "lng": -122.4569,
+        "location": "218 Granada Ave, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1230077",
         "tags": [
           "moderate"
         ]
@@ -3709,6 +3536,49 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338096",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Marin Warehouse - Morning - 2026-27 Winter",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "9:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306914",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "West Marin Community Resource Center",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 38.0691,
+        "lng": -122.8069,
+        "location": "11431 State Route One, Point Reyes Station, CA 94956",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204860",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Potrero Hill Family Resource Center",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "9:15 AM",
+        "end": "12:00 PM",
+        "lat": 37.7533,
+        "lng": -122.3952,
+        "location": "129 Dakota St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=972428",
         "tags": [
           "moderate"
         ]
@@ -3737,6 +3607,20 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338133",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "10:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307000",
         "tags": [
           "moderate"
         ]
@@ -3784,6 +3668,49 @@
         ]
       },
       {
+        "name": "Marin Warehouse - Afternoon - 2026-27 Winter",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306927",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "MCC Health Hub - San Rafael",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "2:30 PM",
+        "lat": 37.9573,
+        "lng": -122.4997,
+        "location": "Marin Community Clinic Health Hub, 3110 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=536314",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "12:45 PM",
+        "end": "3:15 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307000",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/16/2026",
         "date": "2026-12-16",
         "day": "Wednesday",
@@ -3798,6 +3725,20 @@
         ]
       },
       {
+        "name": "West Marin Community Resource Center",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "1:00 PM",
+        "end": "3:00 PM",
+        "lat": 38.0691,
+        "lng": -122.8069,
+        "location": "11431 State Route One, Point Reyes Station, CA 94956",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204862",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/16/2026",
         "date": "2026-12-16",
         "day": "Wednesday",
@@ -3807,6 +3748,90 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338133",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "La Tiendita",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "2:00 PM",
+        "end": "6:00 PM",
+        "lat": 37.7207,
+        "lng": -122.4381,
+        "location": "4834 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1266911",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "La Tiendita",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "3:00 PM",
+        "end": "7:00 PM",
+        "lat": 37.7207,
+        "lng": -122.4381,
+        "location": "4834 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1266911",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Meals on Wheels HDG",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "6:00 AM",
+        "end": "8:00 AM",
+        "lat": 37.7445,
+        "lng": -122.3992,
+        "location": "2142 Jerrold Ave, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1140186",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Webster/ Eddy Food Pantry",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "7:45 AM",
+        "end": "9:30 AM",
+        "lat": 37.7823,
+        "lng": -122.4302,
+        "location": "1280 Webster St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1107362",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Dr. MLK Jr Academy",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "8:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.8722,
+        "lng": -122.5137,
+        "location": "200 Phillips Dr, Sausalito, CA 94965",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1181183",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "North Beach Citizens",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "8:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.7977,
+        "lng": -122.4053,
+        "location": "1034 Kearny St, San Francisco, CA 94133",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=746181",
         "tags": [
           "moderate"
         ]
@@ -3826,6 +3851,20 @@
         ]
       },
       {
+        "name": "Webster/ Eddy Food Pantry",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "8:15 AM",
+        "end": "9:45 AM",
+        "lat": 37.7823,
+        "lng": -122.4302,
+        "location": "1280 Webster St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1107362",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - 12/16/2026",
         "date": "2026-12-16",
         "day": "Wednesday",
@@ -3835,6 +3874,35 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338133",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Marin Warehouse - Morning - 2026-27 Winter",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "9:00 AM",
+        "end": "11:00 AM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306922",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "JFK Towers",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "9:30 AM",
+        "end": "11:30 AM",
+        "lat": 37.7899,
+        "lng": -122.4329,
+        "location": "2441 Sacramento St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1063979",
         "tags": [
           "moderate"
         ]
@@ -3868,6 +3936,20 @@
         ]
       },
       {
+        "name": "Mariposa Gardens - THU (every other week)",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "10:30 AM",
+        "end": "12:00 PM",
+        "lat": 37.7631,
+        "lng": -122.4078,
+        "location": "2445 Mariposa St, San Francisco, CA 94110",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1230079",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - THU - 12/17/2026",
         "date": "2026-12-17",
         "day": "Thursday",
@@ -3877,6 +3959,77 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338157",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Illinois Warehouse - THU Second Shift - 2026-27 Winter",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "11:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306936",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "West Marin Community Resource Center - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "11:00 AM",
+        "end": "5:00 PM",
+        "lat": 38.0691,
+        "lng": -122.8069,
+        "location": "11431 State Route One, Point Reyes Station, CA 94956",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1167282",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Bayview Hunters Point Foundation - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "11:30 AM",
+        "end": "2:30 PM",
+        "lat": 37.7251,
+        "lng": -122.3937,
+        "location": "1625 Carroll Ave, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=889429",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "MEI Food Pantry - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "11:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7895,
+        "lng": -122.4143,
+        "location": "1040 Bush St, San Francisco, CA 94019",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1069549",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "K\u014dmmune - THU (formerly The Good Rural)",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "11:50 AM",
+        "end": "1:30 PM",
+        "lat": 37.709,
+        "lng": -122.4512,
+        "location": "5845 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1078144",
         "tags": [
           "moderate"
         ]
@@ -3910,6 +4063,48 @@
         ]
       },
       {
+        "name": "MCC Health Hub - Novato - THU - Temporary Location 11/19 - 2/25",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "12:00 PM",
+        "end": "3:30 PM",
+        "lat": 37.9573,
+        "lng": -122.4997,
+        "location": "Marin Community Clinic, 3110 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1344218",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "San Geronimo - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "12:00 PM",
+        "end": "2:30 PM",
+        "lat": 38.0145,
+        "lng": -122.6672,
+        "location": "5800 Sir Francis Drake Blvd, San Geronimo, CA 94963",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=536327",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Western Addition Community Market - THU - 2026-27 Winter",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "12:45 PM",
+        "end": "3:15 PM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307025",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - THU - 12/17/2026",
         "date": "2026-12-17",
         "day": "Thursday",
@@ -3924,6 +4119,20 @@
         ]
       },
       {
+        "name": "YWAM - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "1:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7847,
+        "lng": -122.412,
+        "location": "357 Ellis St, San Francisco, CA 94102",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=545880",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
         "name": "DRIVERS - San Francisco Deliveries - THU - 12/17/2026",
         "date": "2026-12-17",
         "day": "Thursday",
@@ -3933,6 +4142,48 @@
         "lng": -122.3869,
         "location": "1050 Marin St, San Francisco, CA 94107",
         "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338157",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Bernal Heights Neighborhood Center - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "2:30 PM",
+        "end": "4:30 PM",
+        "lat": 37.7392,
+        "lng": -122.4161,
+        "location": "515 Cortland Ave, San Francisco, CA 94110",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=803752",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "CLC Bayview - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "7:00 AM",
+        "end": "9:00 AM",
+        "lat": 37.7445,
+        "lng": -122.3992,
+        "location": "2142 Jerrold Ave, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1234673",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army Mission - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "7:30 AM",
+        "end": "9:00 AM",
+        "lat": 37.7517,
+        "lng": -122.4203,
+        "location": "1325 Valencia St, San Francisco, CA 94110",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=690968",
         "tags": [
           "moderate"
         ]
@@ -3965,6 +4216,848 @@
         "tags": [
           "moderate"
         ]
+      },
+      {
+        "name": "CLC Bayview - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "8:30 AM",
+        "end": "10:30 AM",
+        "lat": 37.7445,
+        "lng": -122.3992,
+        "location": "2142 Jerrold Ave, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1234673",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "San Geronimo - THU",
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "start": "9:30 AM",
+        "end": "12:00 PM",
+        "lat": 38.0145,
+        "lng": -122.6672,
+        "location": "5800 Sir Francis Drake Blvd, San Geronimo, CA 94963",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=536327",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "10:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Sunset Neighborhood Beacon Center",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "10:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7535,
+        "lng": -122.496,
+        "location": "3010 Noriega St, San Francisco, CA 94122",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=845696",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Bethel A.M.E Church",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "10:45 AM",
+        "end": "12:45 PM",
+        "lat": 37.7799,
+        "lng": -122.4269,
+        "location": "916 Laguna St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=815219",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - Marin Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "11:00 AM",
+        "end": "2:00 PM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338304",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "11:00 AM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - Marin Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "11:30 AM",
+        "end": "2:30 PM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338304",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "CANTONESE Language Assistance - La Tiendita",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "12:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7207,
+        "lng": -122.4381,
+        "location": "4834 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1266915",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - Marin Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "12:00 PM",
+        "end": "3:00 PM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338304",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "12:00 PM",
+        "end": "3:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "1:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "CANTONESE Language Assistance - La Tiendita",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "2:00 PM",
+        "end": "6:00 PM",
+        "lat": 37.7207,
+        "lng": -122.4381,
+        "location": "4834 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1266915",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "2:00 PM",
+        "end": "5:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "CANTONESE Language Assistance - La Tiendita",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "3:00 PM",
+        "end": "7:00 PM",
+        "lat": 37.7207,
+        "lng": -122.4381,
+        "location": "4834 Mission St, San Francisco, CA 94112",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1266915",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army South of Market - Temporary Location",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "7:00 AM",
+        "end": "10:00 AM",
+        "lat": 37.7799,
+        "lng": -122.4012,
+        "location": "850 Harrison St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1269136",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "end": "10:15 AM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307022",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Illinois Warehouse - First Shift - 2026-27 Winter",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "end": "10:30 AM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94124",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306942",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "OMI Senior Food Pantry at SFSU",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "end": "10:00 AM",
+        "lat": 37.7879,
+        "lng": -122.4075,
+        "location": "HSS Building, 1600 Holloway Ave, Room 206, San Francisco, CA 94132",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338905",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Western Addition Community Market - 2026-27 Winter",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "8:00 AM",
+        "end": "10:15 AM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307035",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Homeless Prenatal Program",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "8:45 AM",
+        "end": "10:30 AM",
+        "lat": 37.7622,
+        "lng": -122.4076,
+        "location": "2500 18th St, San Francisco, CA 94110",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204871",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/18/2026",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338294",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "West Marin Community Resource Center",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 38.0691,
+        "lng": -122.8069,
+        "location": "11431 State Route One, Point Reyes Station, CA 94956",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1204863",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Third Baptist Church - SFP",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "9:30 AM",
+        "end": "11:30 AM",
+        "lat": 37.7779,
+        "lng": -122.4348,
+        "location": "1399 McAllister St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=967881",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "OMI Senior Food Pantry at SFSU",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "9:45 AM",
+        "end": "12:00 PM",
+        "lat": 37.7879,
+        "lng": -122.4075,
+        "location": "HSS Building, 1600 Holloway Ave, Room 206, San Francisco, CA 94132",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338905",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "10:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "10:30 AM",
+        "end": "1:30 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "11:00 AM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "11:30 AM",
+        "end": "2:30 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Curbside SF",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St., San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "12:00 PM",
+        "end": "3:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "12:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "1:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "1:30 PM",
+        "end": "4:30 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "2:00 PM",
+        "end": "5:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/19/2026",
+        "date": "2026-12-19",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "12:30 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338316",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Curbside SF",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "10:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St., San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/22/2026",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "10:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338100",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/22/2026",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "11:00 AM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338100",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "11:30 AM",
+        "end": "2:15 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army South of Market - SFP - THU",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "11:30 AM",
+        "end": "1:30 PM",
+        "lat": 37.7799,
+        "lng": -122.4012,
+        "location": "850 Harrison St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1231651",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Curbside SF",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St., San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "2:00 PM",
+        "end": "4:30 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "4:15 PM",
+        "end": "6:45 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306988",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/22/2026",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338100",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Salvation Army South of Market - SFP - THU",
+        "date": "2026-12-22",
+        "day": "Tuesday",
+        "start": "9:30 AM",
+        "end": "11:30 AM",
+        "lat": 37.7799,
+        "lng": -122.4012,
+        "location": "850 Harrison St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1231651",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Curbside SF",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "10:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St., San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "10:00 AM",
+        "end": "1:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "10:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307000",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Western Addition Community Market - 2026-27 Winter",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "10:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7807,
+        "lng": -122.4294,
+        "location": "1239 Turk St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307019",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "11:00 AM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Curbside SF",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St., San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=579057",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "3:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Marin Warehouse - Afternoon - 2026-27 Winter",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "12:00 PM",
+        "end": "2:00 PM",
+        "lat": 37.9495,
+        "lng": -122.4909,
+        "location": "2550 Kerner Blvd, San Rafael, CA 94901",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1306927",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "China Basin Community Market - 2026-27 Winter",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "12:45 PM",
+        "end": "3:15 PM",
+        "lat": 37.7714,
+        "lng": -122.3917,
+        "location": "1340 4th St, San Francisco, CA 94158",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1307000",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "1:00 PM",
+        "end": "4:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "2:00 PM",
+        "end": "5:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "DRIVERS - San Francisco Deliveries - 12/23/2026",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7491,
+        "lng": -122.3869,
+        "location": "1050 Marin St, San Francisco, CA 94107",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=1338138",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Rosa Parks - SFP",
+        "date": "2026-12-23",
+        "day": "Wednesday",
+        "start": "9:30 AM",
+        "end": "1:00 PM",
+        "lat": 37.7823,
+        "lng": -122.4302,
+        "location": "1280 Webster St, San Francisco, CA 94115",
+        "bookingUrl": "https://volunteering.sfmfoodbank.org/need/detail/?need_id=967882",
+        "tags": [
+          "moderate"
+        ]
       }
     ],
     "cause": "food",
@@ -3976,66 +5069,6 @@
     "events": [
       {
         "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "12:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.7839,
-        "lng": -122.4192,
-        "location": "730 Polk Street, San Francisco, CA",
-        "bookingUrl": "https://www.openhand.org/hotspots",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Kitchen Meal Prep AM (Medically-Tailored Meals)",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.7839,
-        "lng": -122.4192,
-        "location": "730 Polk Street, San Francisco, CA",
-        "bookingUrl": "https://www.openhand.org/hotspots",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "12:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.7839,
-        "lng": -122.4192,
-        "location": "730 Polk Street, San Francisco, CA",
-        "bookingUrl": "https://www.openhand.org/hotspots",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Packout PM (Medically-Tailored Groceries and Meals)",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "12:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.7839,
-        "lng": -122.4192,
-        "location": "730 Polk Street, San Francisco, CA",
-        "bookingUrl": "https://www.openhand.org/hotspots",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
         "date": "2026-12-02",
         "day": "Wednesday",
         "start": "12:30 PM",
@@ -4066,21 +5099,6 @@
       },
       {
         "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "12:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.7839,
-        "lng": -122.4192,
-        "location": "730 Polk Street, San Francisco, CA",
-        "bookingUrl": "https://www.openhand.org/hotspots",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Packout PM (Medically-Tailored Groceries and Meals)",
         "date": "2026-12-03",
         "day": "Thursday",
         "start": "12:30 PM",
@@ -4216,8 +5234,113 @@
       },
       {
         "name": "Kitchen Meal Prep AM (Medically-Tailored Meals)",
-        "date": "2026-12-10",
-        "day": "Thursday",
+        "date": "2026-12-11",
+        "day": "Friday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
+        "date": "2026-12-14",
+        "day": "Monday",
+        "start": "12:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep AM (Medically-Tailored Meals)",
+        "date": "2026-12-14",
+        "day": "Monday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "12:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Packout PM (Medically-Tailored Groceries and Meals)",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "12:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep AM (Medically-Tailored Meals)",
+        "date": "2026-12-15",
+        "day": "Tuesday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep PM (Medically-Tailored Meals)",
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "start": "12:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.7839,
+        "lng": -122.4192,
+        "location": "730 Polk Street, San Francisco, CA",
+        "bookingUrl": "https://www.openhand.org/hotspots",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Kitchen Meal Prep AM (Medically-Tailored Meals)",
+        "date": "2026-12-16",
+        "day": "Wednesday",
         "start": "9:00 AM",
         "end": "12:00 PM",
         "lat": 37.7839,
@@ -4231,8 +5354,8 @@
       },
       {
         "name": "Packout AM (Medically-Tailored Groceries and Meals)",
-        "date": "2026-12-10",
-        "day": "Thursday",
+        "date": "2026-12-16",
+        "day": "Wednesday",
         "start": "9:00 AM",
         "end": "12:00 PM",
         "lat": 37.7839,
@@ -4252,141 +5375,6 @@
     "org": "St. Anthony's Foundation",
     "color": "#1f5f8b",
     "events": [
-      {
-        "name": "Breakfast Service",
-        "date": "2026-11-28",
-        "day": "Saturday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHAMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-11-28%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-11-29",
-        "day": "Sunday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHBMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-11-29%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "FCP Clothing Distribution",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "1:00 PM",
-        "end": "4:00 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sczrMAA&jobId=a1P0W000004wPt2UAE&dtMonthFilter=2026-11-30%2013:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "FCP Clothing Distribution",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "8:30 AM",
-        "end": "12:00 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sd5SMAQ&jobId=a1P0W000004wPt2UAE&dtMonthFilter=2026-11-30%208:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4VMAQ&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-1%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHDMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-1%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Meal Service",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:30 AM",
-        "end": "1:45 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sbYGMAY&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-1%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4WMAQ&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-2%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHEMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-2%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
       {
         "name": "Dining Room Meal Service",
         "date": "2026-12-02",
@@ -4415,20 +5403,6 @@
         "tags": [
           "moderate",
           "indoors"
-        ]
-      },
-      {
-        "name": "Farmers Market",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "2:30 PM",
-        "end": "4:15 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sb5QMAQ&jobId=a1P0W000004wPt3UAE&dtMonthFilter=2026-12-3%2014:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate"
         ]
       },
       {
@@ -4462,36 +5436,6 @@
         ]
       },
       {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4YMAQ&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-4%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHGMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-4%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "Dining Room Meal Service",
         "date": "2026-12-04",
         "day": "Friday",
@@ -4508,21 +5452,6 @@
       },
       {
         "name": "Breakfast Service",
-        "date": "2026-12-05",
-        "day": "Saturday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHHMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-5%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
         "date": "2026-12-06",
         "day": "Sunday",
         "start": "6:30 AM",
@@ -4531,36 +5460,6 @@
         "lng": -122.4126,
         "location": "121 Golden Gate Ave, San Francisco, CA 94102",
         "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHIMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-6%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-07",
-        "day": "Monday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4bMAA&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-7%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-12-07",
-        "day": "Monday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHJMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-7%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
         "tags": [
           "moderate",
           "indoors"
@@ -4702,20 +5601,6 @@
         ]
       },
       {
-        "name": "Farmers Market",
-        "date": "2026-12-10",
-        "day": "Thursday",
-        "start": "2:30 PM",
-        "end": "4:15 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sb5RMAQ&jobId=a1P0W000004wPt3UAE&dtMonthFilter=2026-12-10%2014:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Breakfast Service",
         "date": "2026-12-10",
         "day": "Thursday",
@@ -4806,21 +5691,6 @@
         ]
       },
       {
-        "name": "Dining Room Meal Service",
-        "date": "2026-12-11",
-        "day": "Friday",
-        "start": "9:30 AM",
-        "end": "1:45 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sbYQMAY&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-11%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "Breakfast Service",
         "date": "2026-12-12",
         "day": "Saturday",
@@ -4830,36 +5700,6 @@
         "lng": -122.4126,
         "location": "121 Golden Gate Ave, San Francisco, CA 94102",
         "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHOMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-12%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-13",
-        "day": "Sunday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4hMAA&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-13%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Breakfast Service",
-        "date": "2026-12-13",
-        "day": "Sunday",
-        "start": "6:30 AM",
-        "end": "8:30 AM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002saHPMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2026-12-13%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
         "tags": [
           "moderate",
           "indoors"
@@ -5195,21 +6035,6 @@
         ]
       },
       {
-        "name": "Dining Room Meal Service",
-        "date": "2026-12-20",
-        "day": "Sunday",
-        "start": "9:30 AM",
-        "end": "1:45 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sbYZMAY&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-20%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "Dining Room Second Shift",
         "date": "2026-12-21",
         "day": "Monday",
@@ -5330,21 +6155,6 @@
         ]
       },
       {
-        "name": "Dining Room Meal Service",
-        "date": "2026-12-22",
-        "day": "Tuesday",
-        "start": "9:30 AM",
-        "end": "1:45 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sbYbMAI&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-22%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
         "name": "Dining Room Second Shift",
         "date": "2026-12-23",
         "day": "Wednesday",
@@ -5399,21 +6209,6 @@
         "lng": -122.4126,
         "location": "121 Golden Gate Ave, San Francisco, CA 94102",
         "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sbYcMAI&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-23%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Second Shift",
-        "date": "2026-12-24",
-        "day": "Thursday",
-        "start": "12:00 PM",
-        "end": "1:30 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sc4sMAA&jobId=a1P6T000007xUwMUAU&dtMonthFilter=2026-12-24%2012:0:0&nDaysToShow=1&ShowNumberAvailable=1",
         "tags": [
           "moderate",
           "indoors"
@@ -5563,21 +6358,6 @@
         "lng": -122.4126,
         "location": "121 Golden Gate Ave, San Francisco, CA 94102",
         "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi000002sdCyMAI&jobId=a1P0W000004wPt2UAE&dtMonthFilter=2026-12-26%209:0:0&nDaysToShow=1&ShowNumberAvailable=1",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Dining Room Meal Service",
-        "date": "2026-12-26",
-        "day": "Saturday",
-        "start": "9:30 AM",
-        "end": "1:45 PM",
-        "lat": 37.7818,
-        "lng": -122.4126,
-        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
-        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000057bPlMAI&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2026-12-26%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
         "tags": [
           "moderate",
           "indoors"
@@ -5926,6 +6706,786 @@
           "moderate",
           "indoors"
         ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-01",
+        "day": "Friday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOTMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-1%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-01",
+        "day": "Friday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giZMAQ&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-1%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-02",
+        "day": "Saturday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOUMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-2%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-02",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giaMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-2%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-03",
+        "day": "Sunday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOVMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-3%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-03",
+        "day": "Sunday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gibMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-3%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-04",
+        "day": "Monday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOWMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-4%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-04",
+        "day": "Monday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gicMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-4%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-05",
+        "day": "Tuesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOXMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-5%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-05",
+        "day": "Tuesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gidMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-5%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-06",
+        "day": "Wednesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOYMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-6%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-06",
+        "day": "Wednesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gieMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-6%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-07",
+        "day": "Thursday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOZMAY&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-7%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-07",
+        "day": "Thursday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gifMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-7%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-08",
+        "day": "Friday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOaMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-8%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-08",
+        "day": "Friday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gigMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-8%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-09",
+        "day": "Saturday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hObMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-9%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-09",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gihMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-9%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-10",
+        "day": "Sunday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOcMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-10%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-10",
+        "day": "Sunday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giiMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-10%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-11",
+        "day": "Monday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOdMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-11%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-11",
+        "day": "Monday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gijMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-11%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-12",
+        "day": "Tuesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOeMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-12%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-12",
+        "day": "Tuesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gikMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-12%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-13",
+        "day": "Wednesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOfMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-13%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-13",
+        "day": "Wednesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gilMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-13%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-14",
+        "day": "Thursday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOgMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-14%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-14",
+        "day": "Thursday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gimMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-14%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-15",
+        "day": "Friday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOhMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-15%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-15",
+        "day": "Friday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054ginMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-15%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-16",
+        "day": "Saturday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOiMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-16%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-16",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gioMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-16%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-17",
+        "day": "Sunday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOjMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-17%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-17",
+        "day": "Sunday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gipMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-17%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-18",
+        "day": "Monday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOkMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-18%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-18",
+        "day": "Monday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giqMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-18%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-19",
+        "day": "Tuesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOlMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-19%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-19",
+        "day": "Tuesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054girMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-19%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-20",
+        "day": "Wednesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOmMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-20%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-20",
+        "day": "Wednesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gisMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-20%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-21",
+        "day": "Thursday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOnMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-21%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-21",
+        "day": "Thursday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gitMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-21%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-22",
+        "day": "Friday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOoMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-22%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-22",
+        "day": "Friday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giuMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-22%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-23",
+        "day": "Saturday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOpMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-23%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-23",
+        "day": "Saturday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054givMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-23%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-24",
+        "day": "Sunday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOqMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-24%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-24",
+        "day": "Sunday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giwMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-24%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-25",
+        "day": "Monday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOrMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-25%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-25",
+        "day": "Monday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054gixMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-25%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Breakfast Service",
+        "date": "2027-01-26",
+        "day": "Tuesday",
+        "start": "6:30 AM",
+        "end": "8:30 AM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054hOsMAI&jobId=a1P6T000006E4OdUAK&dtMonthFilter=2027-1-26%206:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Dining Room Meal Service",
+        "date": "2027-01-26",
+        "day": "Tuesday",
+        "start": "9:30 AM",
+        "end": "1:45 PM",
+        "lat": 37.7818,
+        "lng": -122.4126,
+        "location": "121 Golden Gate Ave, San Francisco, CA 94102",
+        "bookingUrl": "https://stanthonysf.my.salesforce-sites.com/volunteer/GW_Volunteers__VolunteersJobListingFS?Calendar=1&volunteerShiftId=a1RRi0000054giyMAA&jobId=a1P0W000004wPsuUAE&dtMonthFilter=2027-1-26%209:30:0&nDaysToShow=1&ShowNumberAvailable=1",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
       }
     ],
     "cause": "housing",
@@ -5943,93 +7503,6 @@
     "color": "#a0731a",
     "events": [
       {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9AQBYA3",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Sort Food - Cypress Center",
-        "date": "2026-11-30",
-        "day": "Monday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.4132,
-        "lng": -121.9527,
-        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PCO8HYAX",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Distribute Food - Ocean View Senior Apartments",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "10:15 AM",
-        "end": "12:00 PM",
-        "lat": 37.5989,
-        "lng": -122.4981,
-        "location": "Ocean View Senior Apartments, 629 Roberts Road, Pacifica, CA 94044",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJdOYAX",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Daly City- Westlake",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "10:30 AM",
-        "end": "12:00 PM",
-        "lat": 37.7054,
-        "lng": -122.4858,
-        "location": "Daly City- Westlake, 101 Lake Merced, Daly City, CA 94015",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000Mkx0kYAB",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Cypress Center",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "1:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.4132,
-        "lng": -121.9527,
-        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEZFdYAP",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Distribute Food - Casa Pacifica Senior Apartments",
-        "date": "2026-12-01",
-        "day": "Tuesday",
-        "start": "9:30 AM",
-        "end": "12:30 PM",
-        "lat": 37.5844,
-        "lng": -122.4749,
-        "location": "Casa Pacifica Senior Apartments, 1060 Terra Nova Boulevard, Pacifica, CA 94044",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJccYAH",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Distribute Food - Crosspoint Church of Silicon Valley",
         "date": "2026-12-02",
         "day": "Wednesday",
@@ -6039,20 +7512,6 @@
         "lng": -121.896,
         "location": "Crosspoint Church of Silicon Valley, 658 Gibraltar Ct, Milpitas, CA 95035",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000MkzIhYAJ",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Greater Life Church",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "12:00 PM",
-        "end": "3:00 PM",
-        "lat": 37.5698,
-        "lng": -122.3117,
-        "location": "Greater Life Church, 525 South Bayshore Boulevard, San Mateo, CA 94401",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJE9YAP",
         "tags": [
           "moderate"
         ]
@@ -6069,35 +7528,6 @@
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJeZYAX",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - St John Vianney Church",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "1:00 PM",
-        "end": "4:30 PM",
-        "lat": 37.3714,
-        "lng": -121.8263,
-        "location": "St John Vianney Church, 4600 Hyland Avenue, San Jose, CA 95127",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJLvYAP",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Cypress Center",
-        "date": "2026-12-02",
-        "day": "Wednesday",
-        "start": "1:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.4132,
-        "lng": -121.9527,
-        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEZFeYAP",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -6242,17 +7672,33 @@
         ]
       },
       {
-        "name": "Distribute Food - Ohlone Chynoweth Commons",
+        "name": "Sort Food - Curtner Center",
+        "date": "2026-12-02",
+        "day": "Wednesday",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.2918,
+        "lng": -121.877,
+        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9Qg1YAF",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Sort Food - Cypress Center",
         "date": "2026-12-03",
         "day": "Thursday",
-        "start": "1:15 PM",
-        "end": "4:30 PM",
-        "lat": 37.258,
-        "lng": -121.8622,
-        "location": "Ohlone Chynoweth Commons, 5300 Terner Way, San Jose, CA 95136",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ1MYAX",
+        "start": "1:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.4132,
+        "lng": -121.9527,
+        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEZFfYAP",
         "tags": [
-          "moderate"
+          "moderate",
+          "indoors"
         ]
       },
       {
@@ -6265,48 +7711,6 @@
         "lng": -122.2158,
         "location": "Hoover Elementary School, 701 Charter Street, Redwood City, CA 94063",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWECnYAP",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - OB Whaley Elementary School",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "2:30 PM",
-        "end": "5:30 PM",
-        "lat": 37.3159,
-        "lng": -121.825,
-        "location": "OB Whaley Elementary School, 2655 Alvin Ave., San Jose, CA 95121",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ4yYAH",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Santee Elementary School",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "3:15 PM",
-        "end": "6:15 PM",
-        "lat": 37.3282,
-        "lng": -121.8467,
-        "location": "Santee Elementary School, 1313 Audubon Dr, San Jose, CA 95122",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJOqYAP",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - St. Leo the Great Catholic Church",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "4:00 PM",
-        "end": "7:00 PM",
-        "lat": 37.3289,
-        "lng": -121.9114,
-        "location": "St. Leo the Great Catholic Church, 88 Race Street, San Jose, CA 95126",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJbrYAH",
         "tags": [
           "moderate"
         ]
@@ -6335,34 +7739,6 @@
         "lng": -122.3043,
         "location": "San Mateo County Event Center, 1346 Saratoga Drive, San Mateo, CA 94403",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LW4hUYAT",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Yu-Ai Kai at Wesley United Methodist Church",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "7:30 AM",
-        "end": "11:30 AM",
-        "lat": 37.3488,
-        "lng": -121.8929,
-        "location": "Yu-Ai Kai at Wesley United Methodist Church, 567 North 6th Street, San Jose, CA 95112",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ71YAH",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - August Boeger Middle School",
-        "date": "2026-12-03",
-        "day": "Thursday",
-        "start": "8:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.3463,
-        "lng": -121.8001,
-        "location": "August Boeger Middle School, 1944 Flint Ave., San Jose, CA 95148",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LW3A3YAL",
         "tags": [
           "moderate"
         ]
@@ -6397,43 +7773,58 @@
         ]
       },
       {
-        "name": "Distribute Food - Crosspoint Church of Silicon Valley",
-        "date": "2026-12-04",
-        "day": "Friday",
-        "start": "11:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.424,
-        "lng": -121.896,
-        "location": "Crosspoint Church of Silicon Valley, 658 Gibraltar Ct, Milpitas, CA 95035",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000Mkyw7YAB",
+        "name": "Distribute Food - Bethel Church",
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "start": "9:30 AM",
+        "end": "12:30 PM",
+        "lat": 37.3043,
+        "lng": -121.9512,
+        "location": "Bethel Church, 1201 South Winchester Boulevard, San Jose, CA 95128",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJdCYAX",
         "tags": [
           "moderate"
         ]
       },
       {
-        "name": "Distribute Food - Rocketship RWC Prep",
+        "name": "Distribute Food - Rebekah Children's Services",
         "date": "2026-12-04",
         "day": "Friday",
-        "start": "2:30 PM",
-        "end": "5:30 PM",
-        "lat": 37.4731,
-        "lng": -122.2314,
-        "location": "Rocketship RWC Prep, 1148 Hudson St, Redwood City, CA 94061",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJIjYAP",
+        "start": "9:00 AM",
+        "end": "12:30 PM",
+        "lat": 37.0131,
+        "lng": -121.5682,
+        "location": "Rebekah Children's Services, 290 I.O.O.F Ave, Gilroy, CA 95020",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJiKYAX",
         "tags": [
           "moderate"
         ]
       },
       {
-        "name": "Distribute Food - Mayfair Golden Manor",
+        "name": "Sort Food - Cypress Center",
         "date": "2026-12-04",
         "day": "Friday",
-        "start": "6:45 AM",
-        "end": "8:45 AM",
-        "lat": 37.3648,
-        "lng": -121.8406,
-        "location": "Mayfair Golden Manor, 2627 Madden Ave., San Jose, CA 95116",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWECgYAP",
+        "start": "9:00 AM",
+        "end": "12:00 PM",
+        "lat": 37.4132,
+        "lng": -121.9527,
+        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEa6rYAD",
+        "tags": [
+          "moderate",
+          "indoors"
+        ]
+      },
+      {
+        "name": "Distribute Food - Samaritan House @ King Center",
+        "date": "2026-12-07",
+        "day": "Monday",
+        "start": "10:00 AM",
+        "end": "12:15 PM",
+        "lat": 37.5732,
+        "lng": -122.3247,
+        "location": "Samaritan House @ King Center, 725 Monte Diablo Ave, San Mateo, CA 94401",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJEMYA5",
         "tags": [
           "moderate"
         ]
@@ -6448,20 +7839,6 @@
         "lng": -122.4644,
         "location": "Trestle Glen Apartments, 370 F Street, Colma, CA 94014",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000OksqpYAB",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Evergreen Community Center",
-        "date": "2026-12-07",
-        "day": "Monday",
-        "start": "7:00 AM",
-        "end": "10:00 AM",
-        "lat": 37.2999,
-        "lng": -121.7716,
-        "location": "Evergreen Community Center, 4860 San Felipe Road, San Jose, CA 95135",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJMxYAP",
         "tags": [
           "moderate"
         ]
@@ -6523,20 +7900,6 @@
         ]
       },
       {
-        "name": "Distribute Food - Mountain View Senior Center",
-        "date": "2026-12-08",
-        "day": "Tuesday",
-        "start": "7:30 AM",
-        "end": "10:30 AM",
-        "lat": 37.3995,
-        "lng": -122.0942,
-        "location": "Mountain View Senior Center, 266 Escuela Ave., Mountain View, CA 94040",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJkEYAX",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Distribute Food - Mater Dolorosa Catholic Church",
         "date": "2026-12-08",
         "day": "Tuesday",
@@ -6551,31 +7914,18 @@
         ]
       },
       {
-        "name": "Distribute Food - Rocketship Los Suenos at PAL",
+        "name": "Sort Food - Cypress Center",
         "date": "2026-12-08",
         "day": "Tuesday",
         "start": "9:00 AM",
         "end": "12:00 PM",
-        "lat": 37.3428,
-        "lng": -121.8496,
-        "location": "Rocketship Los Suenos at PAL, 680 S. 34th Street, San Jose, CA 95116",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000MHO2xYAH",
+        "lat": 37.4132,
+        "lng": -121.9527,
+        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEYYDYA5",
         "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Canada College/SMCCCD",
-        "date": "2026-12-08",
-        "day": "Tuesday",
-        "start": "9:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.4475,
-        "lng": -122.2632,
-        "location": "Canada College/SMCCCD, 4200 Farm Hill Blvd, Redwood City, CA 94061",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000OUUJDYA5",
-        "tags": [
-          "moderate"
+          "moderate",
+          "indoors"
         ]
       },
       {
@@ -6588,48 +7938,6 @@
         "lng": -121.6494,
         "location": "Morgan Hill Comm & Cultural Ctr, 17000 Monterey Rd, Morgan Hill, CA 95037",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJj5YAH",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - New Vision United Methodist Church",
-        "date": "2026-12-09",
-        "day": "Wednesday",
-        "start": "10:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.5974,
-        "lng": -122.3924,
-        "location": "New Vision United Methodist Church, 450 Chadbourne Ave., Millbrae, CA 94030",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJbTYAX",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Crosspoint Church of Silicon Valley",
-        "date": "2026-12-09",
-        "day": "Wednesday",
-        "start": "11:00 AM",
-        "end": "1:00 PM",
-        "lat": 37.424,
-        "lng": -121.896,
-        "location": "Crosspoint Church of Silicon Valley, 658 Gibraltar Ct, Milpitas, CA 95035",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000MkzIiYAJ",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Our Lady Star of the Sea Church",
-        "date": "2026-12-09",
-        "day": "Wednesday",
-        "start": "11:30 AM",
-        "end": "2:00 PM",
-        "lat": 37.4281,
-        "lng": -121.9692,
-        "location": "Our Lady Star of the Sea Church, 1392 Grand Boulevard, Alviso, CA 95002",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWF6xYAH",
         "tags": [
           "moderate"
         ]
@@ -6663,15 +7971,15 @@
         ]
       },
       {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-09",
-        "day": "Wednesday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9Qg4YAF",
+        "name": "Sort Food - Cypress Center",
+        "date": "2026-12-10",
+        "day": "Thursday",
+        "start": "1:30 PM",
+        "end": "3:30 PM",
+        "lat": 37.4132,
+        "lng": -121.9527,
+        "location": "Cypress Center, 4001 N 1st St., San Jose, CA 95134",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PEZFiYAP",
         "tags": [
           "moderate",
           "indoors"
@@ -6776,20 +8084,6 @@
         ]
       },
       {
-        "name": "Distribute Food - St. Maria Goretti Catholic Church",
-        "date": "2026-12-10",
-        "day": "Thursday",
-        "start": "9:00 AM",
-        "end": "12:30 PM",
-        "lat": 37.2968,
-        "lng": -121.8354,
-        "location": "St. Maria Goretti Catholic Church, 2980 Senter Road, San Jose, CA 95111",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJMVYA5",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Distribute Food - Seven Trees Community Center",
         "date": "2026-12-11",
         "day": "Friday",
@@ -6799,50 +8093,6 @@
         "lng": -121.834,
         "location": "Seven Trees Community Center, 3590 Cas Drive, San Jose, CA 95111",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ4HYAX",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-14",
-        "day": "Monday",
-        "start": "1:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9QxsYAF",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-14",
-        "day": "Monday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9Qg6YAF",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Distribute Food - Ocean View Senior Apartments",
-        "date": "2026-12-15",
-        "day": "Tuesday",
-        "start": "10:15 AM",
-        "end": "12:00 PM",
-        "lat": 37.5989,
-        "lng": -122.4981,
-        "location": "Ocean View Senior Apartments, 629 Roberts Road, Pacifica, CA 94044",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJdPYAX",
         "tags": [
           "moderate"
         ]
@@ -6890,35 +8140,6 @@
         ]
       },
       {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-15",
-        "day": "Tuesday",
-        "start": "1:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9QxtYAF",
-        "tags": [
-          "moderate",
-          "indoors"
-        ]
-      },
-      {
-        "name": "Distribute Food - Our Lady of Refuge Church",
-        "date": "2026-12-15",
-        "day": "Tuesday",
-        "start": "2:30 PM",
-        "end": "6:30 PM",
-        "lat": 37.3171,
-        "lng": -121.8458,
-        "location": "Our Lady of Refuge Church, 2165 Lucretia Avenue, San Jose, CA 95122",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJWbYAP",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
         "name": "Distribute Food - Westminster Presbyterian Church",
         "date": "2026-12-15",
         "day": "Tuesday",
@@ -6928,20 +8149,6 @@
         "lng": -121.914,
         "location": "Westminster Presbyterian Church, 1100 Shasta Ave., San Jose, CA 95126",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ80YAH",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - Mountain View Senior Center",
-        "date": "2026-12-15",
-        "day": "Tuesday",
-        "start": "7:30 AM",
-        "end": "10:30 AM",
-        "lat": 37.3995,
-        "lng": -122.0942,
-        "location": "Mountain View Senior Center, 266 Escuela Ave., Mountain View, CA 94040",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJkFYAX",
         "tags": [
           "moderate"
         ]
@@ -6986,21 +8193,6 @@
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LW4i8YAD",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-15",
-        "day": "Tuesday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9QplYAF",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -7058,35 +8250,6 @@
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJEAYA5",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Distribute Food - St John Vianney Church",
-        "date": "2026-12-16",
-        "day": "Wednesday",
-        "start": "1:00 PM",
-        "end": "4:30 PM",
-        "lat": 37.3714,
-        "lng": -121.8263,
-        "location": "St John Vianney Church, 4600 Hyland Avenue, San Jose, CA 95127",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJLxYAP",
-        "tags": [
-          "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-16",
-        "day": "Wednesday",
-        "start": "1:30 PM",
-        "end": "3:30 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9QxuYAF",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -7185,21 +8348,6 @@
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000PKZL4YAP",
         "tags": [
           "moderate"
-        ]
-      },
-      {
-        "name": "Sort Food - Curtner Center",
-        "date": "2026-12-16",
-        "day": "Wednesday",
-        "start": "9:00 AM",
-        "end": "12:00 PM",
-        "lat": 37.2918,
-        "lng": -121.877,
-        "location": "Curtner Center, 750 Curtner Ave, San Jose, CA 95125",
-        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000P9Qg7YAF",
-        "tags": [
-          "moderate",
-          "indoors"
         ]
       },
       {
@@ -7339,6 +8487,62 @@
         "lng": -121.5728,
         "location": "Gilroy Senior Center, 350 W 6th St, Gilroy, CA 95020",
         "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJUyYAP",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Distribute Food - Rocketship RWC Prep",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "2:30 PM",
+        "end": "5:30 PM",
+        "lat": 37.4731,
+        "lng": -122.2314,
+        "location": "Rocketship RWC Prep, 1148 Hudson St, Redwood City, CA 94061",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJIkYAP",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Distribute Food - Mayfair Golden Manor",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "6:45 AM",
+        "end": "8:45 AM",
+        "lat": 37.3648,
+        "lng": -121.8406,
+        "location": "Mayfair Golden Manor, 2627 Madden Ave., San Jose, CA 95116",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWEChYAP",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Distribute Food - Seven Trees Community Center",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "7:00 AM",
+        "end": "10:00 AM",
+        "lat": 37.2851,
+        "lng": -121.834,
+        "location": "Seven Trees Community Center, 3590 Cas Drive, San Jose, CA 95111",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000LWJ4IYAX",
+        "tags": [
+          "moderate"
+        ]
+      },
+      {
+        "name": "Distribute Food - Mayfair Community Center",
+        "date": "2026-12-18",
+        "day": "Friday",
+        "start": "7:30 AM",
+        "end": "11:00 AM",
+        "lat": 37.3511,
+        "lng": -121.8441,
+        "location": "Mayfair Community Center, 2039 Kammerer Avenue, San Jose, CA 95116",
+        "bookingUrl": "https://www.shfb.org/give-help/volunteer/volcalendar-general/?shift_id=a0vPA00000M70TSYAZ",
         "tags": [
           "moderate"
         ]
